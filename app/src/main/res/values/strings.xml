@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Conclave</string>
+    <string name="search">Search</string>
+    <string name="messenger">Messenger</string>
+    <string name="say_hello">Say Hello!</string>
+    <string name="chats">Chats</string>
+</resources>
